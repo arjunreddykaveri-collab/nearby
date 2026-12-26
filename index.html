@@ -23,7 +23,11 @@
     I am a Shopkeeper
   </button>
   </div>
-
+<script>
+  if (/register\.html|shopkeeper\.html/.test(document.referrer)) {
+    document.getElementById('chooser').style.display = 'none';
+  }
+</script>
 <header>
   <h2>Local Shop Finder</h2>
   <p>Find nearby shops and check their availability</p>
