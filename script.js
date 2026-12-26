@@ -433,7 +433,7 @@ async function loadNearbyShops() {
           Number(shop.longitude)
         );
 
-        return distance <= 5;
+        return distance <= 100;
       })
       .map(shop => ({
 
