@@ -10,6 +10,19 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
+  <div id="chooser" style="position:fixed; inset:0; z-index:9999; background:#111a33;
+     display:flex; flex-direction:column; justify-content:center; gap:16px; padding:30px; text-align:center;">
+  <h2 style="color:#e6c675;">Welcome to Local Shop Finder</h2>
+  <p style="color:#d9dce6;">Who are you?</p>
+  <button style="background:#e6c675; color:#111a33;"
+    onclick="document.getElementById('chooser').style.display='none'">
+    I am a Customer
+  </button>
+  <button style="background:#fff; color:#111a33;"
+    onclick="window.location.href='shopkeeper.html'">
+    I am a Shopkeeper
+  </button>
+  </div>
 
 <header>
   <h2>Local Shop Finder</h2>
