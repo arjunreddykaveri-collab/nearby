@@ -211,3 +211,16 @@ footer {
     flex-direction: column;
   }
 }
+#shopList {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 8px;
+}
+
+#shopList .shop-card {
+  flex: 0 0 80%;
+  margin-bottom: 0;
+  scroll-snap-align: start;
+}
