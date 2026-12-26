@@ -224,3 +224,23 @@ footer {
   margin-bottom: 0;
   scroll-snap-align: start;
 }
+/* PREMIUM THEME */
+body { background: #f8f6f1; color: #1c2333; }
+header { background: #111a33; padding: 26px 18px; border-bottom: 3px solid #c9a24b; }
+header h2 { color: #e6c675; letter-spacing: 0.5px; }
+header p { color: #d9dce6; }
+button { border-radius: 30px; }
+.primary { background: #111a33; color: #f0d58c; }
+.secondary { background: #fff; color: #111a33; border: 1px solid #c9a24b; }
+.section-title { color: #111a33; }
+.shop-card, .shopkeeper-box, .route-info {
+  border: 1px solid #eadfc4;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(17, 26, 51, 0.08);
+}
+.shop-card h3 { color: #111a33; }
+.shop-card p { color: #5f6675; }
+.search-box input { border-radius: 30px; border-color: #d8c999; }
+#map { border: 2px solid #c9a24b; border-radius: 18px; }
+.location-help { background: #fbf3de; color: #6b5317; }
+#message { color: #111a33; }
