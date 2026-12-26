@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#16834b">
+  <title>Local Shop Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+<header>
+  <h2>Local Shop Finder</h2>
+  <p>Find nearby shops and check their availability</p>
+</header>
+
+<main class="container">
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search shops...">
+    <button class="primary" onclick="searchShops()">Search</button>
+  </div>
+
+  <div id="map"></div>
+
+  <div class="map-actions">
+    <button class="secondary" onclick="getCurrentLocation()">My Location</button>
+    <button class="secondary" onclick="loadNearbyShops()">Nearby Shops</button>
+  </div>
+
+  <section id="routeInfo" class="route-info">
+    <h3>Directions</h3>
+    <div id="routeDetails"></div>
+    <button class="secondary" onclick="clearRoute()">Clear Route</button>
+  </section>
+
+  <h3 class="section-title">Nearby Shops</h3>
+  <div id="shopList">
+    <p>Allow location access to find nearby shops.</p>
+  </div>
+
+
+<section class="shopkeeper-box">
+  <h3>Shopkeeper Zone</h3>
+  <p>Manage your shop on Nearby.</p>
+
+  <button class="primary full-width"
+    onclick="window.location.href='register.html'">
+    Register Your Shop
+  </button>
+
+<button class="secondary full-width"
+  onclick="window.location.href='shopkeeper.html'">
+  Shopkeeper Dashboard
+</button>
+</section>
+
+
+</main>
+
+<footer>Powered by OpenStreetMap</footer>
+
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+
+</body>
+</html>

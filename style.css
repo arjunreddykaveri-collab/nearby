@@ -1,0 +1,213 @@
+
+/* GENERAL DESIGN */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7f5;
+  color: #26332a;
+}
+
+header {
+  background: #16834b;
+  color: white;
+  padding: 20px 16px;
+}
+
+header h2 {
+  font-size: 22px;
+}
+
+header p {
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+  padding: 15px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 15px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.primary {
+  background: #16834b;
+  color: white;
+}
+
+.secondary {
+  background: #e3f3e8;
+  color: #16834b;
+}
+
+.danger {
+  background: #ffe4e4;
+  color: #b42323;
+}
+
+.full-width {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 13px;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+#map {
+  width: 100%;
+  height: 350px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  z-index: 1;
+}
+
+.map-actions,
+.form-actions,
+.shop-buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.map-actions button,
+.form-actions button,
+.shop-buttons button {
+  flex: 1;
+}
+
+.section-title {
+  font-size: 18px;
+  margin: 23px 0 12px;
+}
+
+.shop-card,
+.shopkeeper-box,
+.form-section,
+.route-info {
+  background: white;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 12px;
+}
+
+.shop-card h3 {
+  font-size: 16px;
+}
+
+.shop-card p {
+  font-size: 13px;
+  color: #777;
+  margin-top: 6px;
+}
+
+.shopkeeper-box {
+  margin-top: 24px;
+}
+
+.shopkeeper-box p {
+  font-size: 13px;
+  color: #777;
+  line-height: 1.5;
+  margin: 8px 0 13px;
+}
+
+.form-section {
+  margin-top: 15px;
+}
+
+.form-section h3 {
+  margin-bottom: 15px;
+}
+
+.form-section label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 12px 0 6px;
+}
+
+.form-section input,
+.form-section select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 5px;
+  font-size: 14px;
+  background: white;
+}
+
+.location-help {
+  background: #eef7f0;
+  color: #28643e;
+  padding: 11px;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.route-info {
+  display: none;
+  line-height: 1.7;
+}
+
+.dashboard {
+  display: none;
+  margin-top: 20px;
+}
+
+#ownerShops {
+  margin-top: 12px;
+}
+
+#message {
+  font-size: 13px;
+  margin-top: 10px;
+  color: #16834b;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 10px;
+  font-size: 12px;
+  color: #888;
+}
+
+@media (max-width: 380px) {
+  #map {
+    height: 300px;
+  }
+
+  .container {
+    padding: 10px;
+  }
+
+  .form-actions,
+  .shop-buttons {
+    flex-direction: column;
+  }
+}

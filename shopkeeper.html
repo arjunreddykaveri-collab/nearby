@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#16834b">
+
+  <title>Shopkeeper Dashboard - Nearby</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <style>
+    .register-container {
+      max-width: 600px;
+      margin: 25px auto;
+      padding: 20px;
+    }
+
+    .register-section {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    #map {
+      width: 100%;
+      height: 300px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+
+    .full-width {
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="register-container">
+
+  <h1>Shopkeeper Zone</h1>
+  <p>Manage your registered shops on Nearby.</p>
+
+  <section id="googleLogin" class="register-section">
+
+    <h2>Shopkeeper Login</h2>
+    <p>Sign in with your Google account.</p>
+
+    <button class="primary full-width"
+      onclick="signInWithGoogle()">
+      Continue with Google
+    </button>
+
+    <p id="authMessage"></p>
+
+  </section>
+
+  <section id="registrationForm"
+    class="register-section"
+    style="display:none;">
+
+    <h2>Shop Details</h2>
+
+    <form id="shopForm">
+
+      <label>Shop Name</label>
+      <input id="shopName" required>
+
+      <label>Owner Name</label>
+      <input id="ownerName" required>
+
+      <label>Shop Address</label>
+      <input id="shopAddress" required>
+
+      <label>Shop Category</label>
+      <select id="shopCategory" required>
+        <option value="">Select category</option>
+        <option value="Grocery">Grocery</option>
+        <option value="Medical">Medical</option>
+        <option value="Restaurant">Restaurant</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Hardware">Hardware</option>
+        <option value="Bakery">Bakery</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label>Phone Number</label>
+      <input id="shopPhone" type="tel"
+        maxlength="10" required>
+
+      <label>Shop Status</label>
+      <select id="shopStatus" required>
+        <option value="open">Open</option>
+        <option value="closed">Closed</option>
+      </select>
+
+      <h3>Shop Location</h3>
+
+      <button type="button"
+        class="secondary full-width"
+        onclick="useShopLocation()">
+        Use Current Location
+      </button>
+
+      <button type="button"
+        class="secondary full-width"
+        onclick="enableMapSelection()">
+        Select Location on Map
+      </button>
+
+      <p id="locationHelp">
+        Choose your shop location.
+      </p>
+
+      <div id="map"></div>
+
+      <button type="submit"
+        class="primary full-width">
+        Save Shop Details
+      </button>
+
+      <p id="message"></p>
+
+    </form>
+  </section>
+
+  <section id="dashboard"
+    class="register-section"
+    style="display:none;">
+
+    <h2>Shopkeeper Dashboard</h2>
+
+    <p>Your registered shops:</p>
+
+    <div id="ownerShops"></div>
+
+    <button class="secondary full-width"
+      onclick="logout()">
+      Logout
+    </button>
+
+  </section>
+
+  <button class="secondary full-width"
+    onclick="window.location.href='index.html'">
+    Back to Home
+  </button>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
