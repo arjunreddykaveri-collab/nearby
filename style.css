@@ -246,3 +246,4 @@ button { border-radius: 30px; }
 #message { color: #111a33; }
 /* BIGGER MAP */
 #map { height: 65vh; min-height: 420px; }
+.shopkeeper-box { display: none; }
