@@ -244,3 +244,5 @@ button { border-radius: 30px; }
 #map { border: 2px solid #c9a24b; border-radius: 18px; }
 .location-help { background: #fbf3de; color: #6b5317; }
 #message { color: #111a33; }
+/* BIGGER MAP */
+#map { height: 65vh; min-height: 420px; }
