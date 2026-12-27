@@ -18,16 +18,20 @@
   <h2 style="color:#e6c675;">Welcome to Nearby</h2>
   <p style="color:#d9dce6;">Who are you?</p>
   <button style="background:#e6c675; color:#111a33;"
-    onclick="document.getElementById('chooser').style.display='none'">
+    onclick="localStorage.setItem('role','customer');document.getElementById('chooser').style.display='none'">
     I am a Customer
   </button>
   <button style="background:#fff; color:#111a33;"
-    onclick="window.location.href='shopkeeper.html'">
+    onclick="localStorage.setItem('role','shopkeeper');window.location.href='shopkeeper.html'">
     I am a Shopkeeper
   </button>
   </div>
 <script>
-  if (/register\.html|shopkeeper\.html/.test(document.referrer)) {
+  const fromShopPages = /register\.html|shopkeeper\.html/.test(document.referrer);
+  const role = localStorage.getItem('role');
+  if (role === 'shopkeeper' && !fromShopPages) {
+    location.replace('shopkeeper.html');
+  } else if (role || fromShopPages) {
     document.getElementById('chooser').style.display = 'none';
   }
 </script>
