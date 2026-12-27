@@ -5,14 +5,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#16834b">
-  <title>Local Shop Finder</title>
+  <title>Nearby</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
 </head>
 <body>
   <div id="chooser" style="position:fixed; inset:0; z-index:9999; background:#111a33;
      display:flex; flex-direction:column; justify-content:center; gap:16px; padding:30px; text-align:center;">
-  <h2 style="color:#e6c675;">Welcome to Local Shop Finder</h2>
+  <h2 style="color:#e6c675;">Welcome to Nearby</h2>
   <p style="color:#d9dce6;">Who are you?</p>
   <button style="background:#e6c675; color:#111a33;"
     onclick="document.getElementById('chooser').style.display='none'">
@@ -29,7 +32,7 @@
   }
 </script>
 <header>
-  <h2>Local Shop Finder</h2>
+  <h2>Nearby</h2>
   <p>Find nearby shops and check their availability</p>
 </header>
 
@@ -77,7 +80,7 @@
 
 </main>
 
-<footer>Powered by OpenStreetMap</footer>
+<footer>Powered by OpenStreetMap · <a href="privacy.html">Privacy Policy</a></footer>
 
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>

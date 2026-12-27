@@ -37,6 +37,9 @@
       width: 100%;
     }
   </style>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
 </head>
 
 <body>
@@ -158,5 +161,20 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="script.js"></script>
 
+<div style="text-align:center;padding:20px">
+<p><a href="privacy.html">Privacy Policy</a></p>
+<button type="button" id="deleteAccount">Delete my account</button>
+</div>
+<script>
+document.getElementById("deleteAccount").onclick = async () => {
+  const { data } = await supabaseClient.auth.getSession();
+  if (!data.session) return alert("Please sign in first.");
+  if (!confirm("Permanently delete your account and shop details?")) return;
+  const { error } = await supabaseClient.rpc("delete_own_account");
+  if (error) return alert("Could not delete: " + error.message);
+  await supabaseClient.auth.signOut({ scope: "local" });
+  location.href = "index.html";
+};
+</script>
 </body>
 </html>
